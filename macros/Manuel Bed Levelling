@@ -1,0 +1,10 @@
+; Probe bed corners
+
+G28									; Home all
+
+G30 P0 X22 Y22 Z-99999 				; Front left screw
+G30 P1 X198 Y22 Z-99999 			; Front right screw
+G30 P2 X22 Y198 Z-99999 			; Rear left screw
+G30 P3 X198 Y198 Z-99999 S4 		; Rear right screw
+
+G28 Z								; Home Z
